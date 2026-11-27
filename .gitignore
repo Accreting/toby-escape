@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+*.zip
+.DS_Store
+my_pins/
+MyVault/
+output/
